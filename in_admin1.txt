@@ -1,0 +1,36 @@
+IN.28	West Bengal
+IN.36	Uttar Pradesh
+IN.26	Tripura
+IN.40	Telangana
+IN.25	Tamil Nadu
+IN.29	Sikkim
+IN.24	Rajasthan
+IN.23	Punjab
+IN.22	Puducherry
+IN.21	Odisha
+IN.20	Nagaland
+IN.31	Mizoram
+IN.18	Meghalaya
+IN.17	Manipur
+IN.16	Maharashtra
+IN.35	Madhya Pradesh
+IN.14	Lakshadweep
+IN.13	Kerala
+IN.19	Karnataka
+IN.12	Jammu and Kashmir
+IN.11	Himachal Pradesh
+IN.10	Haryana
+IN.09	Gujarat
+IN.33	Goa
+IN.07	Delhi
+IN.05	Chandigarh
+IN.34	Bihar
+IN.03	Assam
+IN.30	Arunachal Pradesh
+IN.02	Andhra Pradesh
+IN.01	Andaman and Nicobar
+IN.37	Chhattisgarh
+IN.38	Jharkhand
+IN.39	Uttarakhand
+IN.41	Ladakh
+IN.52	Dadra and Nagar Haveli and Daman and Diu
